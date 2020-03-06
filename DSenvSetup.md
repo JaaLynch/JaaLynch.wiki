@@ -1,8 +1,10 @@
-# Run Linux on windows
+### Reference:
 
 https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
 ### Set up windows subsystem for Linux
+
+In the local system, do the following:
 
 * Open power shell as administrator and run:
 
@@ -10,10 +12,14 @@ https://docs.microsoft.com/en-us/windows/wsl/install-win10
 
 ### Install a Linux distribution
 
+In the local system, do the following:
+
 * Open the Microsoft Store and search for Ubuntu.
 * Install Ubuntu 18.04 LTS
 
-# Setup development environment
+### Setup VS Code
+
+In the local system, do the following:
 
 * Open VS Code
 * Install the python extension
