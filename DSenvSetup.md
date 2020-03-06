@@ -1,5 +1,5 @@
-# Header is here
+# Set up windows subsystem for Linux
 
-And this is a line of text
+In power shell:
 
-`And some code`
+`Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
